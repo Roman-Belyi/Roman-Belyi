@@ -1,17 +1,18 @@
 ## Hi there 👋
 
 
+
 <div align="center">
   <p>Passionate frontend developer with 2+ years of experience building modern, responsive web applications and scalable user interfaces. Focused on clean architecture, type safety, and smooth user experience.</p>
 
-  <a href="https://t.me">
-    <img src="https://shields.io" alt="Telegram" />
+  <a href="https:// t.me/Roman_0xD">
+    <img src="https:// img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   <a href="mailto:roman.belyi962@gmail.com">
-    <img src="https://shields.io" alt="Email" />
+    <img src="https:// img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="GitHub" />
+  <a href="https:// https://github.com">
+    <img src="https:// img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </div>
 
@@ -29,11 +30,11 @@
 
 <div align="center">
   <p><strong>Frontend & Core</strong></p>
-  <img src="https://skillicons.dev" alt="Frontend stack" />
+  <img src="https:// skillicons.dev/icons?i=react,ts,js,redux" alt="Frontend stack" />
 
   <p><strong>Styling & UI</strong></p>
-  <img src="https://skillicons.dev" alt="Styling stack" />
+  <img src="https:// skillicons.dev/icons?i=tailwind,sass,html,css" alt="Styling stack" />
 
   <p><strong>Tools & Infrastructure</strong></p>
-  <img src="https://skillicons.dev" alt="Tools stack" />
+  <img src="https:// skillicons.dev/icons?i=docker,vite,git,github,vscode" alt="Tools stack" />
 </div>
