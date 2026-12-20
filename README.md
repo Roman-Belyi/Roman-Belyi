@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+
 <div align="center">
   <p>Passionate frontend developer with 2+ years of experience building modern, responsive web applications and scalable user interfaces. Focused on clean architecture, type safety, and smooth user experience.</p>
 
@@ -27,8 +28,11 @@
 ### `T e c h   s t a c k`
 
 <div align="center">
-  <p><strong>Frontend & Styling</strong></p>
+  <p><strong>Frontend & Core</strong></p>
   <img src="https://skillicons.dev" alt="Frontend stack" />
+
+  <p><strong>Styling & UI</strong></p>
+  <img src="https://skillicons.dev" alt="Styling stack" />
 
   <p><strong>Tools & Infrastructure</strong></p>
   <img src="https://skillicons.dev" alt="Tools stack" />
