@@ -44,12 +44,3 @@ Focused on clean architecture, type safety, and smooth user experience.
 </div>
 
 
-### Ａｃｔｉｖｉｔｉｅｓ
-
-<div align="center">
-
-<img src="https://vercel.app" alt="GitHub contribution activity graph" width="100%" />
-
-<img src="https://demolab.com" alt="GitHub contribution streak" width="75%" />
-
-</div>
