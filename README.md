@@ -31,7 +31,7 @@ Focused on clean architecture, type safety, and smooth user experience.
 
 **Frontend & Core**
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css" alt="React, TypeScript, JavaScript, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react" alt="React, TypeScript, JavaScript, HTML, CSS" />
 
 **Styling & Design**
 
