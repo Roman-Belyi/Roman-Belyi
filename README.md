@@ -30,15 +30,15 @@ Focused on clean architecture, type safety, and smooth user experience.
 
 **Frontend & Core**
 
-<img src="https://skillicons.dev" alt="React, TypeScript, JavaScript, Zustand" />
+<img src="https://skillicons.dev/icons?i=react,ts,js" alt="React, TypeScript, JavaScript, Zustand" />
 
 **Styling & UI**
 
-<img src="https://skillicons.dev" alt="Tailwind CSS, Sass, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=tailwind,sass,html,css" alt="Tailwind CSS, Sass, HTML, CSS" />
 
 **Tools & infrastructure**
 
-<img src="https://skillicons.dev" alt="Docker, Vite, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=docker,vite,git,github,vscode" alt="Docker, Vite, Git, GitHub, VS Code" />
 
 </div>
 
