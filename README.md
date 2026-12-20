@@ -16,12 +16,13 @@ Focused on clean architecture, type safety, and smooth user experience.
 
 ---
 
+
 ### Ａｂｏｕｔ Ｍｅ
 
-- **Main focus:** Passionate frontend developer with **2+ years of experience** crafting reliable web applications using **React**, **TypeScript**, and **Zustand**.
+- **Main focus:** Passionate frontend developer with **2+ years of experience** crafting reliable web applications using **React**, **TypeScript**, **JavaScript**, and **Zustand**.
 - **Currently working on:** **SpotSpector**, a collaborative music streaming web platform.
-- **UI & Validation:** Experienced with **Tailwind CSS**, **SCSS/SASS**, **Bulma**, **Lucide**, **Zod**, and REST API integration.
-- **Tools & Workflow:** Confident with **Docker**, **Git**, **Vite**, and component-driven architecture.
+- **Styling & UI:** Experienced with **Tailwind CSS**, **SCSS/SASS**, **Bulma**, **HTML5**, **CSS3**, **Figma**, and **Zod** validation.
+- **Tools & Workflow:** Confident with **Docker**, **Git**, **Vite**, **Vercel**, and **Zed** editor.
 - **Learning:** **TanStack Query & Router**, **Next.js**, **Shadcn UI**, and **Framer Motion**.
 
 ### Ｔｅｃｈ ｓｔａｃｋ
@@ -30,17 +31,18 @@ Focused on clean architecture, type safety, and smooth user experience.
 
 **Frontend & Core**
 
-<img src="https://skillicons.dev/icons?i=react,ts,js" alt="React, TypeScript, JavaScript, Zustand" />
+<img src="https://skillicons.dev /icons?i=react,ts,js,html,css" alt="React, TypeScript, JavaScript, HTML, CSS" />
 
-**Styling & UI**
+**Styling & Design**
 
-<img src="https://skillicons.dev/icons?i=tailwind,sass,html,css" alt="Tailwind CSS, Sass, HTML, CSS" />
+<img src="https://skillicons.dev /icons?i=tailwind,sass,figma" alt="Tailwind CSS, Sass, Figma" />
 
-**Tools & infrastructure**
+**Tools & Deployment**
 
-<img src="https://skillicons.dev/icons?i=docker,vite,git,github,vscode" alt="Docker, Vite, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev /icons?i=vite,git,docker,vercel,vscode" alt="Vite, Git, Docker, Vercel, VS Code" />
 
 </div>
+
 
 ### Ａｃｔｉｖｉｔｉｅｓ
 
