@@ -31,15 +31,15 @@ Focused on clean architecture, type safety, and smooth user experience.
 
 **Frontend & Core**
 
-<img src="https://skillicons.dev /icons?i=react,ts,js,html,css" alt="React, TypeScript, JavaScript, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css" alt="React, TypeScript, JavaScript, HTML, CSS" />
 
 **Styling & Design**
 
-<img src="https://skillicons.dev /icons?i=tailwind,sass,figma" alt="Tailwind CSS, Sass, Figma" />
+<img src="https://skillicons.dev/icons?i=tailwind,sass,figma" alt="Tailwind CSS, Sass, Figma" />
 
 **Tools & Deployment**
 
-<img src="https://skillicons.dev /icons?i=vite,git,docker,vercel,vscode" alt="Vite, Git, Docker, Vercel, VS Code" />
+<img src="https://skillicons.dev/icons?i=vite,git,docker,vercel,vscode" alt="Vite, Git, Docker, Vercel, VS Code" />
 
 </div>
 
